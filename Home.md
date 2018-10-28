@@ -1,3 +1,3 @@
 Welcome to the splat wiki!
 
-[Jenkins Concepts]
+[[jenkins-concepts]]
