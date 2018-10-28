@@ -1,3 +1,3 @@
 Welcome to the splat wiki!
 
-[[jenkins-concepts]]
+Splat should be as easy to install/use as Jenkins. See [[jenkins-concepts]]
